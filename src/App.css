@@ -1,0 +1,150 @@
+body {
+   font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+   background-color: #f0f2f5;
+   color: #333;
+   display: flex;
+   justify-content: center;
+   padding: 40px;
+}
+
+h1 {
+   font-size: 36px;
+   font-weight: 600;
+   text-align: center;
+   color: #444;
+   margin-bottom: 25px;
+}
+
+.todo-container {
+   background-color: #fff;
+   width: 420px;
+   padding: 25px;
+   border-radius: 12px;
+   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+}
+
+.todo-list {
+   margin-top: 15px;
+}
+
+.todo-item {
+   display: flex;
+   align-items: center;
+   padding: 12px 15px;
+   margin-bottom: 10px;
+   border-radius: 8px;
+   background-color: #fafafa;
+}
+.todo-item:hover {
+   background-color: #eee;
+}
+
+.todo-item input[type="checkbox"] {
+   margin-right: 12px;
+   width: 18px;
+   height: 18px;
+   accent-color: #4caf50;
+   cursor: pointer;
+}
+
+.todo-item span {
+   flex: 1;
+   font-size: 16px;
+   color: #333;
+}
+.todo-item.completed span {
+   color: #aaa;
+}
+
+.todo-item button {
+   background: #ff6b6b;
+   border: none;
+   color: #fff;
+   cursor: pointer;
+   font-size: 14px;
+   padding: 6px 10px;
+   border-radius: 6px;
+   transition: background 0.2s;
+}
+.todo-item button:hover {
+   background: #ff4b4b;
+}
+
+.todo-controls {
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   margin-top: 20px;
+   font-size: 14px;
+}
+
+.filters {
+   display: flex;
+   gap: 8px;
+}
+.filters button {
+   border: 1px solid #ccc;
+   background: #fff;
+   cursor: pointer;
+   padding: 6px 12px;
+   border-radius: 6px;
+   transition: all 0.2s;
+   font-weight: 500;
+   color: #666;
+}
+
+
+
+.filter-all.active {
+   background: #2196f3;
+   color: #fff;
+   border-color: #2196f3;
+}
+
+
+.filter-active.active {
+   background: #ff9800;
+   color: #fff;
+   border-color: #ff9800;
+}
+.filter-completed.active {
+   background: #4caf50;
+   color: #fff;
+   border-color: #4caf50;
+}
+
+.clear-btn {
+   border: none;
+   margin-top: 10px;
+   border: 1px solid #ccc;
+   background: #fff;
+   cursor: pointer;
+   color: #555;
+   padding: 6px 12px;
+   border-radius: 6px;
+   transition: background 0.2s;
+}
+.clear-btn:hover {
+   background: #ddd;
+}
+
+.clear-btn:active {
+   background-color: red;
+     color: #fff;
+}
+
+.remaining {
+   align-self: flex-start;
+}
+
+.todo-footer {
+   margin-top: 25px;
+   display: flex;
+   justify-content: space-between;
+   border-top: 3px solid #000000;
+}
+
+.placeForm {
+   display: flex;
+   justify-content: center;
+}
